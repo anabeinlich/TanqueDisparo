@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "462985467472",
+    "firebase_url": "https://simuladorbalistico-7e996-default-rtdb.firebaseio.com",
+    "project_id": "simuladorbalistico-7e996",
+    "storage_bucket": "simuladorbalistico-7e996.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:462985467472:android:efa861bc81f275fab86355",
+        "android_client_info": {
+          "package_name": "com.anab.SimuladorBalistico"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa_HSPQfiobpm4bDovxoWQLzeGF40B_0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

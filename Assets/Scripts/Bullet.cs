@@ -1,3 +1,4 @@
+using Firebase;
 using UnityEngine;
 
 public class Bullet : MonoBehaviour
@@ -60,6 +61,23 @@ public class Bullet : MonoBehaviour
         {
             ShotDataManager.Instance.RegistrarTiro(data);
             Debug.Log($"Tiro registrado: Nº {data.numeroDisparo}, Fuerza={data.fuerzaAplicada}");
+        }
+
+        // Para firebase
+        if (FirebaseController.Instance != null)
+        {
+            bool esAcierto = collision.gameObject.CompareTag("Objetivo"); 
+            float anguloTiro = transform.rotation.eulerAngles.x;
+            float distancia = Vector3.Distance(Vector3.zero, transform.position); 
+
+            FirebaseController.Instance.GuardarResultado(
+                anguloTiro,
+                fuerza,
+                masa,
+                esAcierto,
+                distancia,
+                piezas 
+            );
         }
 
         Destroy(gameObject, 5f);
